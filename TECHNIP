@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FMC Technique</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #0a1f44;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #162d5a;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1581092334394-7d1b5c7e59ef') no-repeat center/cover;
+    color: white;
+    padding: 100px 20px;
+}
+
+.services, .about, .projects {
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+button {
+    padding: 15px 25px;
+    background: #0a1f44;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background: #0a1f44;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>FMC Technique</h1>
+    <p>Solutions industrielles & maintenance technique</p>
+</header>
+
+<nav>
+    <a href="#about">À propos</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projets</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Expertise industrielle de pointe</h2>
+    <p>Maintenance, ingénierie et solutions techniques pour vos usines</p>
+    <button>Demander un devis</button>
+</section>
+
+<section id="about" class="about">
+    <h2>À propos</h2>
+    <p>FMC Technique est une entreprise spécialisée dans la maintenance industrielle et la mécanique de précision. Nous accompagnons les entreprises dans l'optimisation de leurs équipements.</p>
+</section>
+
+<section id="services" class="services">
+    <h2>Nos services</h2>
+    <p>✔ Maintenance industrielle</p>
+    <p>✔ Ingénierie mécanique</p>
+    <p>✔ Installation d’équipements</p>
+    <p>✔ Dépannage technique</p>
+</section>
+
+<section id="projects" class="projects">
+    <h2>Projets</h2>
+    <p>Interventions sur sites industriels, modernisation d’équipements, optimisation de lignes de production.</p>
+</section>
+
+<section id="contact" class="services">
+    <h2>Contact</h2>
+    <form>
+        <input type="text" placeholder="Nom" required><br><br>
+        <input type="email" placeholder="Email" required><br><br>
+        <textarea placeholder="Message" required></textarea><br><br>
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 FMC Technique - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
